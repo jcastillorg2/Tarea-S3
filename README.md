@@ -2,7 +2,7 @@
 ## Comparación entre Programación Tradicional y Programación Orientada a Objetos en Python
 
 ### Datos del estudiante
-Nombre completo: FELIPE ALFREDO ALARCON VINCES
+Nombre completo: JOHANNA LUCIA CASTILLO RODRIGUEZ
 
 ---
 
@@ -48,8 +48,12 @@ Archivos: programacion_poo/mascota.py programacion_poo/main.py
 
 ## Reflexión
 
-La Programación Tradicional organiza el programa mediante funciones y variables. Este enfoque es adecuado para programas pequeños y sencillos, pero cuando el proyecto crece puede resultar más difícil de mantener.
+La Programación Tradicional organiza el programa mediante funciones y variables. 
+Este enfoque es adecuado para programas pequeños y sencillos, pero cuando el proyecto crece puede resultar más difícil de mantener.
 
-La Programación Orientada a Objetos permite representar elementos del mundo real mediante clases y objetos. Gracias a ello, el código es más organizado, reutilizable y fácil de ampliar. Además, facilita la encapsulación de datos y comportamientos dentro de una misma estructura, mejorando el mantenimiento del software.
+La Programación Orientada a Objetos permite representar elementos del mundo real mediante clases y objetos. 
+Gracias a ello, el código es más organizado, reutilizable y fácil de ampliar. 
+Además, facilita la encapsulación de datos y comportamientos dentro de una misma estructura, mejorando el mantenimiento del software.
 
-En este ejercicio se observó que ambos enfoques resuelven el mismo problema, pero la Programación Orientada a Objetos proporciona una estructura más clara y escalable para proyectos de mayor tamaño.
+En este ejercicio se observó que ambos enfoques resuelven el mismo problema, pero la Programación Orientada a Objetos 
+proporciona una estructura más clara y escalable para proyectos de mayor tamaño.
